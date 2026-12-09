@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>UIAppFonts</key><array><string>Manrope.ttf</string></array>
+<key>CFBundleDisplayName</key><string>Tuttofare Bergamo</string>
+<key>CFBundleURLTypes</key><array><dict>
+<key>CFBundleURLName</key><string>com.tuttofarebergamosrl.gestione.auth</string>
+<key>CFBundleURLSchemes</key><array><string>tuttofare-bergamo</string></array>
+<key>CFBundleTypeRole</key><string>Viewer</string>
+</dict></array>
+<key>NSCameraUsageDescription</key><string>Scatta le foto del sopralluogo e del lavoro per allegarle alla pratica cliente.</string>
+<key>NSFaceIDUsageDescription</key><string>Proteggi l’accesso a clienti, pratiche e documenti di Tuttofare Bergamo.</string>
+<key>NSLocationWhenInUseUsageDescription</key><string>Durante il turno 08–18 puoi condividere la tua posizione con Mattia per coordinare gli interventi. Puoi fermarla in qualsiasi momento.</string>
+<key>NSLocationAlwaysAndWhenInUseUsageDescription</key><string>Se attivi il turno automatico, condividi la posizione con Mattia nei giorni scelti dalle 08 alle 18, anche con l’app in secondo piano. Puoi mettere in pausa o disattivare la condivisione in ogni momento.</string>
+<key>UIBackgroundModes</key><array><string>location</string><string>fetch</string></array>
+<key>BGTaskSchedulerPermittedIdentifiers</key><array><string>com.tuttofarebergamosrl.gestione.shift</string></array>
+</dict></plist>

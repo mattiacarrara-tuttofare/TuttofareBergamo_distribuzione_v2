@@ -1,0 +1,270 @@
+{
+  "logs": [],
+  "actor": {
+    "name": "Mattia",
+    "role": "owner",
+    "userId": "39a4b5ec-4fb0-42dc-a718-5a03080dac4a"
+  },
+  "tasks": [
+    {
+      "id": "80338b20-f96a-48fb-a868-88b8c28bc4f0",
+      "due": "2026-11-13T09:00:00+00:00",
+      "done": 0,
+      "phase": "survey",
+      "state": "ready",
+      "title": "Compila il sopralluogo: rilievi, foto e dubbi",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:47.949+00:00",
+      "overdue": true,
+      "assignee": "Mattia",
+      "practice": "4e6a8633-b92b-4ff6-a420-ac2e152f85c2",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:47.949+00:00",
+      "dependencies": [],
+      "workflow_key": "survey",
+      "blocked_reason": ""
+    },
+    {
+      "id": "b099f615-4363-4277-a34d-cd6abb948b20",
+      "due": "2026-11-13T09:00:00+00:00",
+      "done": 0,
+      "phase": "survey",
+      "state": "ready",
+      "title": "Compila il sopralluogo: rilievi, foto e dubbi",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:47.965+00:00",
+      "overdue": true,
+      "assignee": "Ale",
+      "practice": "7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:47.996+00:00",
+      "dependencies": [],
+      "workflow_key": "survey",
+      "blocked_reason": ""
+    }
+  ],
+  "alerts": [
+    {
+      "id": 25,
+      "body": "Ale ha aggiunto un messaggio.",
+      "link": "task:b099f615-4363-4277-a34d-cd6abb948b20",
+      "title": "Nuova risposta nella pratica",
+      "created": "2026-11-14T13:37:47.996+00:00",
+      "read_at": null
+    },
+    {
+      "id": 7,
+      "body": "Cliente Due",
+      "link": "practice:7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "title": "Nuovo appuntamento",
+      "created": "2026-11-14T13:37:47.965+00:00",
+      "read_at": null
+    },
+    {
+      "id": 3,
+      "body": "Compila il sopralluogo: rilievi, foto e dubbi",
+      "link": "task:80338b20-f96a-48fb-a868-88b8c28bc4f0",
+      "title": "Un compito richiede attenzione",
+      "created": "2026-11-14T13:37:47.954+00:00",
+      "read_at": null
+    },
+    {
+      "id": 4,
+      "body": "Compila il sopralluogo: rilievi, foto e dubbi",
+      "link": "task:80338b20-f96a-48fb-a868-88b8c28bc4f0",
+      "title": "Adesso tocca a te",
+      "created": "2026-11-14T13:37:47.954+00:00",
+      "read_at": null
+    },
+    {
+      "id": 2,
+      "body": "Cliente Uno",
+      "link": "practice:4e6a8633-b92b-4ff6-a420-ac2e152f85c2",
+      "title": "Nuovo appuntamento",
+      "created": "2026-11-14T13:37:47.949+00:00",
+      "read_at": null
+    }
+  ],
+  "extras": [],
+  "photos": [],
+  "visits": [],
+  "reports": [],
+  "stalled": [],
+  "calendar": [
+    {
+      "id": "0bbbe59a-e90a-4e6f-9b32-7959024a812c",
+      "due": "2027-01-01T09:00:00+00:00",
+      "done": 0,
+      "notes": "",
+      "scope": "office",
+      "title": "Prova office",
+      "updated": "2026-11-14T13:37:47.969+00:00",
+      "version": 0,
+      "assignee": "Mattia",
+      "special_notes": "",
+      "duration_minutes": 60
+    },
+    {
+      "id": "427b8c1d-30e1-469b-8db8-97a1579b3d96",
+      "due": "2027-01-01T11:00:00+00:00",
+      "done": 0,
+      "notes": "",
+      "scope": "technical",
+      "title": "Prova technical",
+      "updated": "2026-11-14T13:37:47.97+00:00",
+      "version": 0,
+      "assignee": "Mattia",
+      "special_notes": "",
+      "duration_minutes": 60
+    }
+  ],
+  "messages": [
+    {
+      "id": "54d2bbca-4405-4e13-b134-38aad0beecc7",
+      "task": "b099f615-4363-4277-a34d-cd6abb948b20",
+      "text": "Quale materiale serve?",
+      "author": "Mattia",
+      "created": "2026-11-14T13:37:47.994+00:00",
+      "practice": "7e2f9910-9b61-496a-a853-f13024f7cd95"
+    },
+    {
+      "id": "19257420-2fd2-443a-8ee3-72e835032909",
+      "task": "b099f615-4363-4277-a34d-cd6abb948b20",
+      "text": "Verifico il fornitore.",
+      "author": "Ale",
+      "created": "2026-11-14T13:37:47.996+00:00",
+      "practice": "7e2f9910-9b61-496a-a853-f13024f7cd95"
+    }
+  ],
+  "customers": [
+    {
+      "id": "ac11ef27-c7a4-4d1b-b832-ee16748079a0",
+      "name": "Cliente Due",
+      "email": "",
+      "notes": "",
+      "phone": "",
+      "address": "Via di prova 1",
+      "created": "2026-11-14T13:37:47.965+00:00",
+      "version": 0,
+      "last_name": "Due",
+      "first_name": "Cliente"
+    },
+    {
+      "id": "a3d16bab-d94c-455b-9943-d40a9cbcbc40",
+      "name": "Cliente Uno",
+      "email": "",
+      "notes": "",
+      "phone": "",
+      "address": "Via di prova 1",
+      "created": "2026-11-14T13:37:47.949+00:00",
+      "version": 0,
+      "last_name": "Uno",
+      "first_name": "Cliente"
+    }
+  ],
+  "documents": [],
+  "equipment": [],
+  "practices": [
+    {
+      "id": "7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "notes": "",
+      "phone": "",
+      "title": "Verifica prese",
+      "client": "Cliente Due",
+      "status": "quote",
+      "address": "Via di prova 1",
+      "created": "2026-11-14T13:37:47.965+00:00",
+      "updated": "2026-11-14T13:37:47.98+00:00",
+      "decision": "pending",
+      "surveyor": "Ale",
+      "last_name": "Due",
+      "readiness": {
+        "label": "Da preventivare",
+        "ready": false,
+        "blockers": []
+      },
+      "survey_at": "2026-11-13T09:00:00+00:00",
+      "categories": [
+        "Elettrico"
+      ],
+      "first_name": "Cliente",
+      "accepted_at": null,
+      "appointment": null,
+      "assigned_to": "Ale",
+      "customer_id": "ac11ef27-c7a4-4d1b-b832-ee16748079a0",
+      "intake_type": "quote",
+      "preparation": [],
+      "survey_notes": "Controllare quadro",
+      "work_minutes": 60,
+      "work_special": "",
+      "booking_notes": "Solo dati inventati",
+      "quote_sent_at": null,
+      "survey_minutes": 60,
+      "survey_special": "",
+      "fiscal_required": 0,
+      "workflow_version": 1,
+      "survey_completed_at": null
+    },
+    {
+      "id": "4e6a8633-b92b-4ff6-a420-ac2e152f85c2",
+      "notes": "",
+      "phone": "",
+      "title": "Verifica prese",
+      "client": "Cliente Uno",
+      "status": "quote",
+      "address": "Via di prova 1",
+      "created": "2026-11-14T13:37:47.949+00:00",
+      "updated": "2026-11-14T13:37:47.949+00:00",
+      "decision": "pending",
+      "surveyor": "Mattia",
+      "last_name": "Uno",
+      "readiness": {
+        "label": "Da preventivare",
+        "ready": false,
+        "blockers": []
+      },
+      "survey_at": "2026-11-13T09:00:00+00:00",
+      "categories": [],
+      "first_name": "Cliente",
+      "accepted_at": null,
+      "appointment": null,
+      "assigned_to": "",
+      "customer_id": "a3d16bab-d94c-455b-9943-d40a9cbcbc40",
+      "intake_type": "quote",
+      "preparation": [],
+      "survey_notes": "",
+      "work_minutes": 60,
+      "work_special": "",
+      "booking_notes": "Solo dati inventati",
+      "quote_sent_at": null,
+      "survey_minutes": 60,
+      "survey_special": "",
+      "fiscal_required": 0,
+      "workflow_version": 0,
+      "survey_completed_at": null
+    }
+  ],
+  "reminders": [],
+  "signatures": [],
+  "observations": [],
+  "reservations": [],
+  "equipment_busy": [],
+  "reminder_history": [],
+  "pilot_capabilities": [
+    "booking",
+    "confirmed",
+    "survey",
+    "workflow",
+    "files",
+    "calendar",
+    "reminders",
+    "logs",
+    "extras",
+    "signatures",
+    "equipment",
+    "observations"
+  ],
+  "calendar_preferences": null
+}

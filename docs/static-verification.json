@@ -1,0 +1,21 @@
+{
+  "static_preflight": "passed",
+  "source_references": 51,
+  "icons": 11,
+  "locked_dependencies": 7,
+  "bundle_id": "com.tuttofarebergamosrl.gestione",
+  "distribution_team": "H92BC87XXV",
+  "local_candidate": "1.0 (33)",
+  "remote_push_compiled": false,
+  "compiled_or_signed": false,
+  "verification_date": "2026-12-09",
+  "scope": "Static source/configuration checks only, on Linux",
+  "bash_syntax_files": 7,
+  "python_ast_files": 3,
+  "original_source_files_unchanged": 128,
+  "original_upload_sha256": "da9ab974e1073faf6b8de8231224d63caf2d7805d29ab7336208e716890cbbbc",
+  "native_swift_tests_executed": false,
+  "signed_archives_created": false,
+  "build_uploaded": false,
+  "automatic_distribution_active": false
+}

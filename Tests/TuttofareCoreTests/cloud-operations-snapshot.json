@@ -1,0 +1,1618 @@
+{
+  "logs": [
+    {
+      "id": "edafa083-5349-4ef2-9096-5df043d96c36",
+      "item": "",
+      "kind": "time",
+      "unit": "",
+      "notes": "Prova ore",
+      "person": "Ale",
+      "voided": 0,
+      "created": "2026-11-14T13:37:48.263+00:00",
+      "minutes": 90,
+      "can_edit": true,
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "quantity": 0,
+      "work_date": "2026-11-22",
+      "void_reason": "",
+      "unit_cost_cents": null
+    },
+    {
+      "id": "0f662e40-d03a-4bf6-90a3-580ddca29b0e",
+      "item": "Ricambio prova",
+      "kind": "material",
+      "unit": "pz",
+      "notes": "Inventato",
+      "person": "Ale",
+      "voided": 1,
+      "created": "2026-11-14T13:37:48.497+00:00",
+      "minutes": 0,
+      "can_edit": true,
+      "practice": "7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "quantity": 2,
+      "work_date": "2026-11-12",
+      "void_reason": "Quantità da correggere",
+      "unit_cost_cents": 1250
+    }
+  ],
+  "actor": {
+    "name": "Mattia",
+    "role": "owner",
+    "userId": "39a4b5ec-4fb0-42dc-a718-5a03080dac4a"
+  },
+  "tasks": [
+    {
+      "id": "80338b20-f96a-48fb-a868-88b8c28bc4f0",
+      "due": "2026-11-13T09:00:00+00:00",
+      "done": 0,
+      "phase": "survey",
+      "state": "ready",
+      "title": "Compila il sopralluogo: rilievi, foto e dubbi",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:47.949+00:00",
+      "overdue": true,
+      "assignee": "Mattia",
+      "practice": "4e6a8633-b92b-4ff6-a420-ac2e152f85c2",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:47.949+00:00",
+      "dependencies": [],
+      "workflow_key": "survey",
+      "blocked_reason": ""
+    },
+    {
+      "id": "b099f615-4363-4277-a34d-cd6abb948b20",
+      "due": "2026-11-14T10:00:00+00:00",
+      "done": 0,
+      "phase": "survey",
+      "state": "ready",
+      "title": "Compila il sopralluogo: rilievi, foto e dubbi",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:47.965+00:00",
+      "overdue": true,
+      "assignee": "Ale",
+      "practice": "7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.399+00:00",
+      "dependencies": [],
+      "workflow_key": "survey",
+      "blocked_reason": ""
+    },
+    {
+      "id": "ccea4752-2a89-41e4-a2a2-7a462bd05eb9",
+      "due": "2026-11-20T09:00:00+00:00",
+      "done": 1,
+      "phase": "survey",
+      "state": "done",
+      "title": "Compila il sopralluogo: rilievi, foto e dubbi",
+      "waits": [],
+      "result": "Sopralluogo concluso da Ale",
+      "created": "2026-11-14T13:37:48.008+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.012+00:00",
+      "dependencies": [],
+      "workflow_key": "survey",
+      "blocked_reason": ""
+    },
+    {
+      "id": "0468d319-65b5-414a-9f52-f2e6b7130afb",
+      "due": "2026-11-16T13:37:48.012+00:00",
+      "done": 1,
+      "phase": "technical",
+      "state": "done",
+      "title": "Richiedi offerta e disponibilità al fornitore",
+      "waits": [],
+      "result": "Non necessario: Materiale a magazzino",
+      "created": "2026-11-14T13:37:48.012+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.092+00:00",
+      "dependencies": [
+        "material_list"
+      ],
+      "workflow_key": "supplier_request",
+      "blocked_reason": ""
+    },
+    {
+      "id": "07e1afdd-65e4-4f47-9e9a-c640880cf48a",
+      "due": "2026-11-18T13:37:48.012+00:00",
+      "done": 1,
+      "phase": "quote",
+      "state": "done",
+      "title": "Invia il preventivo al cliente",
+      "waits": [],
+      "result": "Invio registrato da Fabiana",
+      "created": "2026-11-14T13:37:48.012+00:00",
+      "overdue": false,
+      "assignee": "Fabiana",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.122+00:00",
+      "dependencies": [
+        "quote_prepare"
+      ],
+      "workflow_key": "quote_send",
+      "blocked_reason": ""
+    },
+    {
+      "id": "178d92e8-2bba-40dc-8f9e-7b09e2279b5f",
+      "due": "2026-11-15T13:37:48.012+00:00",
+      "done": 1,
+      "phase": "technical",
+      "state": "done",
+      "title": "Definisci il materiale necessario",
+      "waits": [],
+      "result": "Prese e cavi",
+      "created": "2026-11-14T13:37:48.012+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.079+00:00",
+      "dependencies": [
+        "feasibility"
+      ],
+      "workflow_key": "material_list",
+      "blocked_reason": ""
+    },
+    {
+      "id": "7dd58e22-c28d-480d-829a-6e95ad8b6ae6",
+      "due": "2026-11-15T13:37:48.012+00:00",
+      "done": 1,
+      "phase": "technical",
+      "state": "done",
+      "title": "Verifica fattibilità e dubbi tecnici",
+      "waits": [],
+      "result": "Fattibile",
+      "created": "2026-11-14T13:37:48.012+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.073+00:00",
+      "dependencies": [
+        "survey"
+      ],
+      "workflow_key": "feasibility",
+      "blocked_reason": ""
+    },
+    {
+      "id": "8284f0eb-a28e-4b77-8eac-f9808fe4260b",
+      "due": "2026-11-16T13:37:48.012+00:00",
+      "done": 1,
+      "phase": "technical",
+      "state": "done",
+      "title": "Conferma fattibilità, materiali e forniture · Idraulico",
+      "waits": [],
+      "result": "Rubinetto standard",
+      "created": "2026-11-14T13:37:48.012+00:00",
+      "overdue": false,
+      "assignee": "Mattia",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.111+00:00",
+      "dependencies": [
+        "survey"
+      ],
+      "workflow_key": "trade_idraulico",
+      "blocked_reason": ""
+    },
+    {
+      "id": "c0b30542-c9f9-4919-89a5-d0bcaaed6171",
+      "due": "2026-11-17T13:37:48.012+00:00",
+      "done": 1,
+      "phase": "quote",
+      "state": "done",
+      "title": "Prepara importi e contenuto del preventivo",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:48.012+00:00",
+      "overdue": false,
+      "assignee": "Mattia",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.118+00:00",
+      "dependencies": [
+        "survey",
+        "feasibility",
+        "material_list",
+        "supplier_quote",
+        "trade_idraulico"
+      ],
+      "workflow_key": "quote_prepare",
+      "blocked_reason": ""
+    },
+    {
+      "id": "c95849ed-b5e8-483b-98dc-6027613ffe90",
+      "due": "2026-11-17T13:37:48.012+00:00",
+      "done": 1,
+      "phase": "technical",
+      "state": "done",
+      "title": "Registra offerta e tempi del fornitore",
+      "waits": [],
+      "result": "Non necessario: Materiale già disponibile",
+      "created": "2026-11-14T13:37:48.012+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.098+00:00",
+      "dependencies": [
+        "supplier_request"
+      ],
+      "workflow_key": "supplier_quote",
+      "blocked_reason": ""
+    },
+    {
+      "id": "f0af4f2d-e7d6-4908-b810-a5e79f560182",
+      "due": "2026-11-16T13:37:48.122+00:00",
+      "done": 0,
+      "phase": "quote",
+      "state": "stopped",
+      "title": "Sollecita risposta al preventivo",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:48.122+00:00",
+      "overdue": false,
+      "assignee": "Fabiana",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 1,
+      "activity_at": "2026-11-14T13:37:48.138+00:00",
+      "dependencies": [],
+      "workflow_key": "followup",
+      "blocked_reason": ""
+    },
+    {
+      "id": "2916900d-5252-41c2-8228-245609957787",
+      "due": "2026-11-17T13:37:48.138+00:00",
+      "done": 1,
+      "phase": "preparation",
+      "state": "done",
+      "title": "Verifica attrezzatura ed eventuali noleggi",
+      "waits": [],
+      "result": "Non necessario: Attrezzatura propria disponibile",
+      "created": "2026-11-14T13:37:48.138+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.184+00:00",
+      "dependencies": [
+        "feasibility"
+      ],
+      "workflow_key": "equipment",
+      "blocked_reason": ""
+    },
+    {
+      "id": "3f139e08-aea0-44bb-b588-ddb02fe073a7",
+      "due": "2026-11-17T13:37:48.138+00:00",
+      "done": 1,
+      "phase": "preparation",
+      "state": "done",
+      "title": "Conferma materiale disponibile per l’intervento",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:48.138+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.176+00:00",
+      "dependencies": [
+        "material_order"
+      ],
+      "workflow_key": "material_ready",
+      "blocked_reason": ""
+    },
+    {
+      "id": "69c45a4c-680a-409e-8571-9cdcba9be024",
+      "due": "2026-11-16T13:37:48.138+00:00",
+      "done": 1,
+      "phase": "preparation",
+      "state": "done",
+      "title": "Ordina il materiale e conferma la consegna",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:48.138+00:00",
+      "overdue": false,
+      "assignee": "Fabiana",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.168+00:00",
+      "dependencies": [
+        "material_list",
+        "supplier_quote",
+        "trade_idraulico"
+      ],
+      "workflow_key": "material_order",
+      "blocked_reason": ""
+    },
+    {
+      "id": "6c73c9be-db8b-4c12-a206-8794baf21090",
+      "due": "2026-11-22T09:00:00+00:00",
+      "done": 1,
+      "phase": "execution",
+      "state": "done",
+      "title": "Esegui il lavoro e compila il fine intervento",
+      "waits": [],
+      "result": "Rapporto finale registrato da Ale",
+      "created": "2026-11-14T13:37:48.138+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.249+00:00",
+      "dependencies": [
+        "survey",
+        "feasibility",
+        "material_ready",
+        "equipment",
+        "deposit",
+        "schedule",
+        "trade_idraulico"
+      ],
+      "workflow_key": "run_work",
+      "blocked_reason": ""
+    },
+    {
+      "id": "8e452441-b725-47c7-8dcf-da1f89f6dcf4",
+      "due": "2026-11-15T13:37:48.138+00:00",
+      "done": 1,
+      "phase": "preparation",
+      "state": "done",
+      "title": "Fissa e conferma la data dell’intervento",
+      "waits": [],
+      "result": "Data confermata da Fabiana",
+      "created": "2026-11-14T13:37:48.138+00:00",
+      "overdue": false,
+      "assignee": "Fabiana",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.2+00:00",
+      "dependencies": [],
+      "workflow_key": "schedule",
+      "blocked_reason": ""
+    },
+    {
+      "id": "dd645c6d-1399-464c-b1c6-4af0eddc7b36",
+      "due": "2026-11-15T13:37:48.138+00:00",
+      "done": 1,
+      "phase": "preparation",
+      "state": "done",
+      "title": "Invia la fattura di acconto del 50%",
+      "waits": [],
+      "result": "Invio registrato nella prova",
+      "created": "2026-11-14T13:37:48.138+00:00",
+      "overdue": false,
+      "assignee": "Fabiana",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.161+00:00",
+      "dependencies": [],
+      "workflow_key": "deposit",
+      "blocked_reason": ""
+    },
+    {
+      "id": "54ae1bc2-8c93-480e-83ee-d4f3e8400362",
+      "due": "2026-11-16T13:37:48.279+00:00",
+      "done": 1,
+      "phase": "closure",
+      "state": "done",
+      "title": "Consegna la dichiarazione di conformità, se dovuta",
+      "waits": [],
+      "result": "Non necessario: Verifica di prova senza modifica impianto",
+      "created": "2026-11-14T13:37:48.249+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.289+00:00",
+      "dependencies": [
+        "run_work"
+      ],
+      "workflow_key": "conformity",
+      "blocked_reason": ""
+    },
+    {
+      "id": "77f6c0d6-201f-4ae3-8c60-ba8bf2b230f5",
+      "due": "2026-11-16T13:37:48.289+00:00",
+      "done": 1,
+      "phase": "closure",
+      "state": "done",
+      "title": "Completa i documenti per il recupero fiscale",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:48.249+00:00",
+      "overdue": false,
+      "assignee": "Fabiana",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.302+00:00",
+      "dependencies": [
+        "run_work"
+      ],
+      "workflow_key": "fiscal",
+      "blocked_reason": ""
+    },
+    {
+      "id": "ad700d56-9c2a-4c2f-b911-28b005d3a4a7",
+      "due": "2026-11-17T13:37:48.302+00:00",
+      "done": 1,
+      "phase": "closure",
+      "state": "done",
+      "title": "Verifica tutti i documenti e chiudi la pratica",
+      "waits": [],
+      "result": "Chiusura verificata da Fabiana",
+      "created": "2026-11-14T13:37:48.249+00:00",
+      "overdue": false,
+      "assignee": "Fabiana",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.312+00:00",
+      "dependencies": [
+        "balance_invoice",
+        "conformity",
+        "fiscal"
+      ],
+      "workflow_key": "close_review",
+      "blocked_reason": ""
+    },
+    {
+      "id": "b9a537bf-5297-42a3-a26a-e76900a524e3",
+      "due": "2026-11-15T13:37:48.249+00:00",
+      "done": 1,
+      "phase": "closure",
+      "state": "done",
+      "title": "Controlla ore e materiali utilizzati",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:48.249+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.271+00:00",
+      "dependencies": [
+        "run_work"
+      ],
+      "workflow_key": "records",
+      "blocked_reason": ""
+    },
+    {
+      "id": "d1f02f02-1dd6-4fcd-a693-57f3b09f2547",
+      "due": "2026-11-16T13:37:48.271+00:00",
+      "done": 1,
+      "phase": "closure",
+      "state": "done",
+      "title": "Invia la fattura di saldo finale",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:48.249+00:00",
+      "overdue": false,
+      "assignee": "Fabiana",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.279+00:00",
+      "dependencies": [
+        "records"
+      ],
+      "workflow_key": "balance_invoice",
+      "blocked_reason": ""
+    },
+    {
+      "id": "dab9f656-6a50-4731-8e49-de536528fc41",
+      "due": "2026-11-13T10:00:00+00:00",
+      "done": 0,
+      "phase": "survey",
+      "state": "ready",
+      "title": "Compila il sopralluogo: rilievi, foto e dubbi",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:48.388+00:00",
+      "overdue": true,
+      "assignee": "Mattia",
+      "practice": "6d22091c-8932-4afa-8870-8b14a8981834",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.388+00:00",
+      "dependencies": [],
+      "workflow_key": "survey",
+      "blocked_reason": ""
+    },
+    {
+      "id": "033402f0-aa00-4ada-8b4b-323e107a3b75",
+      "due": "2026-11-16T13:37:48.435+00:00",
+      "done": 0,
+      "phase": "preparation",
+      "state": "waiting",
+      "title": "Ordina il materiale e conferma la consegna",
+      "waits": [
+        {
+          "id": "ff6d5ea6-967c-4497-9510-a777c842911e",
+          "title": "Definisci il materiale necessario",
+          "assignee": "Ale"
+        },
+        {
+          "id": "f64e7230-2da1-4551-bdbb-a79e2706875e",
+          "title": "Registra offerta e tempi del fornitore",
+          "assignee": "Ale"
+        }
+      ],
+      "result": "",
+      "created": "2026-11-14T13:37:48.435+00:00",
+      "overdue": false,
+      "assignee": "Fabiana",
+      "practice": "c9ca13e0-926e-4b1a-af51-86ea0c965d64",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.435+00:00",
+      "dependencies": [
+        "material_list",
+        "supplier_quote"
+      ],
+      "workflow_key": "material_order",
+      "blocked_reason": ""
+    },
+    {
+      "id": "7bd26c42-021e-4668-ad50-b37a9abf5c7e",
+      "due": "2026-11-15T13:37:48.435+00:00",
+      "done": 0,
+      "phase": "technical",
+      "state": "ready",
+      "title": "Verifica fattibilità e dubbi tecnici",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:48.435+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "c9ca13e0-926e-4b1a-af51-86ea0c965d64",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.435+00:00",
+      "dependencies": [],
+      "workflow_key": "feasibility",
+      "blocked_reason": ""
+    },
+    {
+      "id": "84bcb54b-c871-48be-b38b-edb4adbf2017",
+      "due": "2026-11-16T13:37:48.435+00:00",
+      "done": 0,
+      "phase": "technical",
+      "state": "waiting",
+      "title": "Richiedi offerta e disponibilità al fornitore",
+      "waits": [
+        {
+          "id": "ff6d5ea6-967c-4497-9510-a777c842911e",
+          "title": "Definisci il materiale necessario",
+          "assignee": "Ale"
+        }
+      ],
+      "result": "",
+      "created": "2026-11-14T13:37:48.435+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "c9ca13e0-926e-4b1a-af51-86ea0c965d64",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.435+00:00",
+      "dependencies": [
+        "material_list"
+      ],
+      "workflow_key": "supplier_request",
+      "blocked_reason": ""
+    },
+    {
+      "id": "9753cd71-fddc-44ad-8f44-c931ad36d91a",
+      "due": "2026-11-15T13:37:48.435+00:00",
+      "done": 1,
+      "phase": "preparation",
+      "state": "done",
+      "title": "Fissa e conferma la data dell’intervento",
+      "waits": [],
+      "result": "Data fissata con la richiesta di lavoro",
+      "created": "2026-11-14T13:37:48.435+00:00",
+      "overdue": false,
+      "assignee": "Fabiana",
+      "practice": "c9ca13e0-926e-4b1a-af51-86ea0c965d64",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.435+00:00",
+      "dependencies": [],
+      "workflow_key": "schedule",
+      "blocked_reason": ""
+    },
+    {
+      "id": "98000ff3-d652-4233-bff8-8925b3f1cf1a",
+      "due": "2027-02-01T09:00:00+00:00",
+      "done": 0,
+      "phase": "execution",
+      "state": "waiting",
+      "title": "Esegui il lavoro e compila il fine intervento",
+      "waits": [
+        {
+          "id": "7bd26c42-021e-4668-ad50-b37a9abf5c7e",
+          "title": "Verifica fattibilità e dubbi tecnici",
+          "assignee": "Ale"
+        },
+        {
+          "id": "98cd4c9d-28ae-422b-8854-9cd143254a51",
+          "title": "Conferma materiale disponibile per l’intervento",
+          "assignee": "Ale"
+        },
+        {
+          "id": "e839a02b-a85a-454f-93cc-d3c59c85d9c2",
+          "title": "Verifica attrezzatura ed eventuali noleggi",
+          "assignee": "Ale"
+        },
+        {
+          "id": "a2fbe931-0824-48ce-a84f-2ad1755ac043",
+          "title": "Invia la fattura di acconto del 50%",
+          "assignee": "Fabiana"
+        }
+      ],
+      "result": "",
+      "created": "2026-11-14T13:37:48.435+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "c9ca13e0-926e-4b1a-af51-86ea0c965d64",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.435+00:00",
+      "dependencies": [
+        "feasibility",
+        "material_ready",
+        "equipment",
+        "deposit",
+        "schedule"
+      ],
+      "workflow_key": "run_work",
+      "blocked_reason": ""
+    },
+    {
+      "id": "98cd4c9d-28ae-422b-8854-9cd143254a51",
+      "due": "2027-01-31T09:00:00+00:00",
+      "done": 0,
+      "phase": "preparation",
+      "state": "waiting",
+      "title": "Conferma materiale disponibile per l’intervento",
+      "waits": [
+        {
+          "id": "033402f0-aa00-4ada-8b4b-323e107a3b75",
+          "title": "Ordina il materiale e conferma la consegna",
+          "assignee": "Fabiana"
+        }
+      ],
+      "result": "",
+      "created": "2026-11-14T13:37:48.435+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "c9ca13e0-926e-4b1a-af51-86ea0c965d64",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.435+00:00",
+      "dependencies": [
+        "material_order"
+      ],
+      "workflow_key": "material_ready",
+      "blocked_reason": ""
+    },
+    {
+      "id": "a2fbe931-0824-48ce-a84f-2ad1755ac043",
+      "due": "2026-11-15T13:37:48.435+00:00",
+      "done": 0,
+      "phase": "preparation",
+      "state": "ready",
+      "title": "Invia la fattura di acconto del 50%",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:48.435+00:00",
+      "overdue": false,
+      "assignee": "Fabiana",
+      "practice": "c9ca13e0-926e-4b1a-af51-86ea0c965d64",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.435+00:00",
+      "dependencies": [],
+      "workflow_key": "deposit",
+      "blocked_reason": ""
+    },
+    {
+      "id": "e839a02b-a85a-454f-93cc-d3c59c85d9c2",
+      "due": "2027-01-31T09:00:00+00:00",
+      "done": 0,
+      "phase": "preparation",
+      "state": "waiting",
+      "title": "Verifica attrezzatura ed eventuali noleggi",
+      "waits": [
+        {
+          "id": "7bd26c42-021e-4668-ad50-b37a9abf5c7e",
+          "title": "Verifica fattibilità e dubbi tecnici",
+          "assignee": "Ale"
+        }
+      ],
+      "result": "",
+      "created": "2026-11-14T13:37:48.435+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "c9ca13e0-926e-4b1a-af51-86ea0c965d64",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.435+00:00",
+      "dependencies": [
+        "feasibility"
+      ],
+      "workflow_key": "equipment",
+      "blocked_reason": ""
+    },
+    {
+      "id": "f64e7230-2da1-4551-bdbb-a79e2706875e",
+      "due": "2026-11-17T13:37:48.435+00:00",
+      "done": 0,
+      "phase": "technical",
+      "state": "waiting",
+      "title": "Registra offerta e tempi del fornitore",
+      "waits": [
+        {
+          "id": "84bcb54b-c871-48be-b38b-edb4adbf2017",
+          "title": "Richiedi offerta e disponibilità al fornitore",
+          "assignee": "Ale"
+        }
+      ],
+      "result": "",
+      "created": "2026-11-14T13:37:48.435+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "c9ca13e0-926e-4b1a-af51-86ea0c965d64",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.435+00:00",
+      "dependencies": [
+        "supplier_request"
+      ],
+      "workflow_key": "supplier_quote",
+      "blocked_reason": ""
+    },
+    {
+      "id": "ff6d5ea6-967c-4497-9510-a777c842911e",
+      "due": "2026-11-15T13:37:48.435+00:00",
+      "done": 0,
+      "phase": "technical",
+      "state": "waiting",
+      "title": "Definisci il materiale necessario",
+      "waits": [
+        {
+          "id": "7bd26c42-021e-4668-ad50-b37a9abf5c7e",
+          "title": "Verifica fattibilità e dubbi tecnici",
+          "assignee": "Ale"
+        }
+      ],
+      "result": "",
+      "created": "2026-11-14T13:37:48.435+00:00",
+      "overdue": false,
+      "assignee": "Ale",
+      "practice": "c9ca13e0-926e-4b1a-af51-86ea0c965d64",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.435+00:00",
+      "dependencies": [
+        "feasibility"
+      ],
+      "workflow_key": "material_list",
+      "blocked_reason": ""
+    },
+    {
+      "id": "1108701a-060b-4134-8bfa-26d954201043",
+      "due": "2027-02-02T09:00:00+00:00",
+      "done": 0,
+      "phase": "survey",
+      "state": "ready",
+      "title": "Compila il sopralluogo: rilievi, foto e dubbi",
+      "waits": [],
+      "result": "",
+      "created": "2026-11-14T13:37:48.454+00:00",
+      "overdue": false,
+      "assignee": "Mattia",
+      "practice": "322c0e6f-2ea5-411d-b376-fe91884b224c",
+      "cancelled": 0,
+      "activity_at": "2026-11-14T13:37:48.454+00:00",
+      "dependencies": [],
+      "workflow_key": "survey",
+      "blocked_reason": ""
+    }
+  ],
+  "alerts": [
+    {
+      "id": 339,
+      "body": "Solo collaudo",
+      "link": "agenda",
+      "title": "Prova",
+      "created": "2026-11-14T13:37:48.548+00:00",
+      "read_at": null
+    },
+    {
+      "id": 329,
+      "body": "Trapano prova",
+      "link": "equipment:214869ad-aaea-4291-9cda-6b1533efc16d",
+      "title": "Attrezzatura da controllare",
+      "created": "2026-11-14T13:37:48.526+00:00",
+      "read_at": null
+    },
+    {
+      "id": 325,
+      "body": "Cliente Due",
+      "link": "practice:7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "title": "Extra da valutare",
+      "created": "2026-11-14T13:37:48.514+00:00",
+      "read_at": null
+    },
+    {
+      "id": 302,
+      "body": "Controlla documenti",
+      "link": "reminder:91f5f8a5-b701-40a1-8910-b2a056a06ae2",
+      "title": "Fabiana ha completato un incarico",
+      "created": "2026-11-14T13:37:48.477+00:00",
+      "read_at": null
+    },
+    {
+      "id": 291,
+      "body": "Compila il sopralluogo: rilievi, foto e dubbi",
+      "link": "task:1108701a-060b-4134-8bfa-26d954201043",
+      "title": "Adesso tocca a te",
+      "created": "2026-11-14T13:37:48.456+00:00",
+      "read_at": null
+    },
+    {
+      "id": 287,
+      "body": "Cliente Uno",
+      "link": "practice:322c0e6f-2ea5-411d-b376-fe91884b224c",
+      "title": "Nuovo appuntamento",
+      "created": "2026-11-14T13:37:48.454+00:00",
+      "read_at": null
+    },
+    {
+      "id": 273,
+      "body": "Cliente Uno",
+      "link": "practice:c9ca13e0-926e-4b1a-af51-86ea0c965d64",
+      "title": "Nuovo appuntamento",
+      "created": "2026-11-14T13:37:48.435+00:00",
+      "read_at": null
+    },
+    {
+      "id": 246,
+      "body": "Compila il sopralluogo: rilievi, foto e dubbi",
+      "link": "task:dab9f656-6a50-4731-8e49-de536528fc41",
+      "title": "Un compito richiede attenzione",
+      "created": "2026-11-14T13:37:48.39+00:00",
+      "read_at": null
+    },
+    {
+      "id": 247,
+      "body": "Compila il sopralluogo: rilievi, foto e dubbi",
+      "link": "task:dab9f656-6a50-4731-8e49-de536528fc41",
+      "title": "Adesso tocca a te",
+      "created": "2026-11-14T13:37:48.39+00:00",
+      "read_at": null
+    },
+    {
+      "id": 243,
+      "body": "Cliente Uno",
+      "link": "practice:6d22091c-8932-4afa-8870-8b14a8981834",
+      "title": "Nuovo appuntamento",
+      "created": "2026-11-14T13:37:48.388+00:00",
+      "read_at": null
+    },
+    {
+      "id": 101,
+      "body": "Prepara importi e contenuto del preventivo",
+      "link": "task:c0b30542-c9f9-4919-89a5-d0bcaaed6171",
+      "title": "Adesso tocca a te",
+      "created": "2026-11-14T13:37:48.112+00:00",
+      "read_at": null
+    },
+    {
+      "id": 37,
+      "body": "Conferma fattibilità, materiali e forniture · Idraulico",
+      "link": "task:8284f0eb-a28e-4b77-8eac-f9808fe4260b",
+      "title": "Adesso tocca a te",
+      "created": "2026-11-14T13:37:48.014+00:00",
+      "read_at": null
+    },
+    {
+      "id": 33,
+      "body": "Cliente Flusso completo",
+      "link": "practice:06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "title": "Nuovo appuntamento",
+      "created": "2026-11-14T13:37:48.008+00:00",
+      "read_at": null
+    },
+    {
+      "id": 25,
+      "body": "Ale ha aggiunto un messaggio.",
+      "link": "task:b099f615-4363-4277-a34d-cd6abb948b20",
+      "title": "Nuova risposta nella pratica",
+      "created": "2026-11-14T13:37:47.996+00:00",
+      "read_at": null
+    },
+    {
+      "id": 7,
+      "body": "Cliente Due",
+      "link": "practice:7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "title": "Nuovo appuntamento",
+      "created": "2026-11-14T13:37:47.965+00:00",
+      "read_at": null
+    },
+    {
+      "id": 4,
+      "body": "Compila il sopralluogo: rilievi, foto e dubbi",
+      "link": "task:80338b20-f96a-48fb-a868-88b8c28bc4f0",
+      "title": "Adesso tocca a te",
+      "created": "2026-11-14T13:37:47.954+00:00",
+      "read_at": null
+    },
+    {
+      "id": 3,
+      "body": "Compila il sopralluogo: rilievi, foto e dubbi",
+      "link": "task:80338b20-f96a-48fb-a868-88b8c28bc4f0",
+      "title": "Un compito richiede attenzione",
+      "created": "2026-11-14T13:37:47.954+00:00",
+      "read_at": null
+    },
+    {
+      "id": 2,
+      "body": "Cliente Uno",
+      "link": "practice:4e6a8633-b92b-4ff6-a420-ac2e152f85c2",
+      "title": "Nuovo appuntamento",
+      "created": "2026-11-14T13:37:47.949+00:00",
+      "read_at": null
+    }
+  ],
+  "extras": [
+    {
+      "id": "bf18eed2-79ac-4fd8-8900-f8761e72bfe9",
+      "author": "Ale",
+      "status": "done",
+      "created": "2026-11-14T13:37:48.514+00:00",
+      "updated": "2026-11-14T13:37:48.516+00:00",
+      "version": 2,
+      "practice": "7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "description": "Aggiungere una presa",
+      "can_complete": true,
+      "decision_note": "Concordato nella prova"
+    }
+  ],
+  "photos": [
+    {
+      "id": "759fc07e-50b1-4985-aef0-e277587c1967",
+      "mime": "image/jpeg",
+      "size": 123,
+      "task": "b099f615-4363-4277-a34d-cd6abb948b20",
+      "extra": null,
+      "phase": "survey",
+      "author": "Ale",
+      "created": "2026-11-14T13:37:48.368+00:00",
+      "message": null,
+      "category": "photo",
+      "filename": "sopralluogo-prova.jpg",
+      "practice": "7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "reminder": null,
+      "observation": null
+    }
+  ],
+  "visits": [
+    {
+      "id": "c9fe1d51-ed02-4654-9de8-cd9da8dee2a8",
+      "person": "Ale",
+      "starts": "2026-11-21T09:00:00+00:00",
+      "created": "2026-11-14T13:37:48.238+00:00",
+      "minutes": 120,
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb"
+    }
+  ],
+  "reports": [
+    {
+      "id": "401288c0-2aa7-4c95-8306-3067c4e1e347",
+      "notes": "Ritorno concordato",
+      "author": "Ale",
+      "created": "2026-11-14T13:37:48.238+00:00",
+      "outcome": "return_required",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "materials": "",
+      "returnDate": "2026-11-22T09:00:00+00:00"
+    },
+    {
+      "id": "7da1a80d-700f-46cf-bf40-d269353d8500",
+      "notes": "Lavoro di prova terminato",
+      "author": "Ale",
+      "created": "2026-11-14T13:37:48.249+00:00",
+      "outcome": "completed",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "materials": "Materiali inventati",
+      "returnDate": null
+    }
+  ],
+  "stalled": [],
+  "calendar": [
+    {
+      "id": "0bbbe59a-e90a-4e6f-9b32-7959024a812c",
+      "due": "2027-01-01T09:00:00+00:00",
+      "done": 0,
+      "notes": "",
+      "scope": "office",
+      "title": "Prova office",
+      "updated": "2026-11-14T13:37:47.969+00:00",
+      "version": 0,
+      "assignee": "Mattia",
+      "special_notes": "",
+      "duration_minutes": 60
+    },
+    {
+      "id": "427b8c1d-30e1-469b-8db8-97a1579b3d96",
+      "due": "2027-01-01T11:00:00+00:00",
+      "done": 0,
+      "notes": "",
+      "scope": "technical",
+      "title": "Prova technical",
+      "updated": "2026-11-14T13:37:47.97+00:00",
+      "version": 0,
+      "assignee": "Mattia",
+      "special_notes": "",
+      "duration_minutes": 60
+    },
+    {
+      "id": "d44c7fcf-1453-4475-bfac-9756565a6676",
+      "due": "2027-02-02T09:00:00+00:00",
+      "done": 1,
+      "notes": "",
+      "scope": "office",
+      "title": "Scadenza riservata",
+      "updated": "2026-11-14T13:37:48.453+00:00",
+      "version": 1,
+      "assignee": "Mattia",
+      "special_notes": "",
+      "duration_minutes": 60
+    }
+  ],
+  "messages": [
+    {
+      "id": "54d2bbca-4405-4e13-b134-38aad0beecc7",
+      "task": "b099f615-4363-4277-a34d-cd6abb948b20",
+      "text": "Quale materiale serve?",
+      "author": "Mattia",
+      "created": "2026-11-14T13:37:47.994+00:00",
+      "practice": "7e2f9910-9b61-496a-a853-f13024f7cd95"
+    },
+    {
+      "id": "19257420-2fd2-443a-8ee3-72e835032909",
+      "task": "b099f615-4363-4277-a34d-cd6abb948b20",
+      "text": "Verifico il fornitore.",
+      "author": "Ale",
+      "created": "2026-11-14T13:37:47.996+00:00",
+      "practice": "7e2f9910-9b61-496a-a853-f13024f7cd95"
+    }
+  ],
+  "customers": [
+    {
+      "id": "a3d16bab-d94c-455b-9943-d40a9cbcbc40",
+      "name": "Cliente Corretto",
+      "email": "prova@example.test",
+      "notes": "Contatto di prova",
+      "phone": "123",
+      "address": "Nuovo indirizzo inventato",
+      "created": "2026-11-14T13:37:47.949+00:00",
+      "version": 1,
+      "last_name": "Corretto",
+      "first_name": "Cliente"
+    },
+    {
+      "id": "ac11ef27-c7a4-4d1b-b832-ee16748079a0",
+      "name": "Cliente Due",
+      "email": "",
+      "notes": "",
+      "phone": "",
+      "address": "Via di prova 1",
+      "created": "2026-11-14T13:37:47.965+00:00",
+      "version": 0,
+      "last_name": "Due",
+      "first_name": "Cliente"
+    },
+    {
+      "id": "6ada4834-b128-4c04-b124-5a729168369d",
+      "name": "Cliente Flusso completo",
+      "email": "",
+      "notes": "",
+      "phone": "",
+      "address": "Via di prova 1",
+      "created": "2026-11-14T13:37:48.008+00:00",
+      "version": 0,
+      "last_name": "Flusso completo",
+      "first_name": "Cliente"
+    },
+    {
+      "id": "ae275d15-70f1-4132-a847-63c5aaaca167",
+      "name": "Cliente Uno",
+      "email": "",
+      "notes": "",
+      "phone": "",
+      "address": "Via di prova 1",
+      "created": "2026-11-14T13:37:48.388+00:00",
+      "version": 0,
+      "last_name": "Uno",
+      "first_name": "Cliente"
+    },
+    {
+      "id": "f346ec98-ea0e-42a1-850f-a14fe7f30468",
+      "name": "Cliente Uno",
+      "email": "",
+      "notes": "",
+      "phone": "",
+      "address": "Via di prova 1",
+      "created": "2026-11-14T13:37:48.454+00:00",
+      "version": 0,
+      "last_name": "Uno",
+      "first_name": "Cliente"
+    }
+  ],
+  "documents": [
+    {
+      "id": "504a68bc-71fd-4129-bbb5-d489350e41a2",
+      "mime": "application/pdf",
+      "size": 123,
+      "task": null,
+      "extra": null,
+      "phase": "other",
+      "author": "Ale",
+      "created": "2026-11-14T13:37:48.34+00:00",
+      "message": null,
+      "category": "supplier",
+      "filename": "offerta-prova.pdf",
+      "practice": "7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "reminder": null,
+      "observation": null
+    },
+    {
+      "id": "77f6f19e-e041-4f52-ae3d-34d3dd358cfe",
+      "mime": "application/pdf",
+      "size": 123,
+      "task": null,
+      "extra": null,
+      "phase": "other",
+      "author": "Fabiana",
+      "created": "2026-11-14T13:37:48.35+00:00",
+      "message": null,
+      "category": "office",
+      "filename": "offerta-prova.pdf",
+      "practice": "7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "reminder": null,
+      "observation": null
+    }
+  ],
+  "equipment": [
+    {
+      "id": "214869ad-aaea-4291-9cda-6b1533efc16d",
+      "kind": "tool",
+      "name": "Trapano prova",
+      "status": "maintenance",
+      "version": 1,
+      "reference": ""
+    }
+  ],
+  "practices": [
+    {
+      "id": "322c0e6f-2ea5-411d-b376-fe91884b224c",
+      "notes": "",
+      "phone": "",
+      "title": "Verifica prese",
+      "client": "Cliente Uno",
+      "status": "quote",
+      "address": "Via di prova 1",
+      "created": "2026-11-14T13:37:48.454+00:00",
+      "updated": "2026-11-14T13:37:48.454+00:00",
+      "decision": "pending",
+      "surveyor": "Mattia",
+      "last_name": "Uno",
+      "readiness": {
+        "label": "Da preventivare",
+        "ready": false,
+        "blockers": []
+      },
+      "survey_at": "2027-02-02T09:00:00+00:00",
+      "categories": [],
+      "first_name": "Cliente",
+      "accepted_at": null,
+      "appointment": null,
+      "assigned_to": "",
+      "customer_id": "f346ec98-ea0e-42a1-850f-a14fe7f30468",
+      "intake_type": "quote",
+      "preparation": [],
+      "survey_notes": "",
+      "work_minutes": 60,
+      "work_special": "",
+      "booking_notes": "Solo dati inventati",
+      "quote_sent_at": null,
+      "survey_minutes": 60,
+      "survey_special": "",
+      "fiscal_required": 0,
+      "workflow_version": 0,
+      "survey_completed_at": null
+    },
+    {
+      "id": "c9ca13e0-926e-4b1a-af51-86ea0c965d64",
+      "notes": "",
+      "phone": "",
+      "title": "Verifica prese",
+      "client": "Cliente Uno",
+      "status": "scheduled",
+      "address": "Via di prova 1",
+      "created": "2026-11-14T13:37:48.435+00:00",
+      "updated": "2026-11-14T13:37:48.435+00:00",
+      "decision": "accepted",
+      "surveyor": "Ale",
+      "last_name": "Uno",
+      "readiness": {
+        "label": "Il lavoro non è ancora pronto",
+        "ready": false,
+        "blockers": [
+          {
+            "id": "7bd26c42-021e-4668-ad50-b37a9abf5c7e",
+            "title": "Verifica fattibilità e dubbi tecnici",
+            "assignee": "Ale"
+          },
+          {
+            "id": "98cd4c9d-28ae-422b-8854-9cd143254a51",
+            "title": "Conferma materiale disponibile per l’intervento",
+            "assignee": "Ale"
+          },
+          {
+            "id": "e839a02b-a85a-454f-93cc-d3c59c85d9c2",
+            "title": "Verifica attrezzatura ed eventuali noleggi",
+            "assignee": "Ale"
+          },
+          {
+            "id": "a2fbe931-0824-48ce-a84f-2ad1755ac043",
+            "title": "Invia la fattura di acconto del 50%",
+            "assignee": "Fabiana"
+          }
+        ]
+      },
+      "survey_at": "2027-02-01T09:00:00+00:00",
+      "categories": [
+        "Elettrico"
+      ],
+      "first_name": "Cliente",
+      "accepted_at": "2026-11-14T13:37:48.435+00:00",
+      "appointment": "2027-02-01T09:00:00+00:00",
+      "assigned_to": "Ale",
+      "customer_id": "a3d16bab-d94c-455b-9943-d40a9cbcbc40",
+      "intake_type": "confirmed",
+      "preparation": [],
+      "survey_notes": "",
+      "work_minutes": 60,
+      "work_special": "",
+      "booking_notes": "Solo dati inventati",
+      "quote_sent_at": null,
+      "survey_minutes": 60,
+      "survey_special": "",
+      "fiscal_required": 0,
+      "workflow_version": 0,
+      "survey_completed_at": "2026-11-14T13:37:48.435+00:00"
+    },
+    {
+      "id": "6d22091c-8932-4afa-8870-8b14a8981834",
+      "notes": "",
+      "phone": "",
+      "title": "Verifica prese",
+      "client": "Cliente Uno",
+      "status": "quote",
+      "address": "Via di prova 1",
+      "created": "2026-11-14T13:37:48.388+00:00",
+      "updated": "2026-11-14T13:37:48.388+00:00",
+      "decision": "pending",
+      "surveyor": "Mattia",
+      "last_name": "Uno",
+      "readiness": {
+        "label": "Da preventivare",
+        "ready": false,
+        "blockers": []
+      },
+      "survey_at": "2026-11-13T10:00:00+00:00",
+      "categories": [],
+      "first_name": "Cliente",
+      "accepted_at": null,
+      "appointment": null,
+      "assigned_to": "",
+      "customer_id": "ae275d15-70f1-4132-a847-63c5aaaca167",
+      "intake_type": "quote",
+      "preparation": [],
+      "survey_notes": "",
+      "work_minutes": 60,
+      "work_special": "",
+      "booking_notes": "Solo dati inventati",
+      "quote_sent_at": null,
+      "survey_minutes": 60,
+      "survey_special": "",
+      "fiscal_required": 0,
+      "workflow_version": 0,
+      "survey_completed_at": null
+    },
+    {
+      "id": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb",
+      "notes": "",
+      "phone": "",
+      "title": "Verifica prese",
+      "client": "Cliente Flusso completo",
+      "status": "closed",
+      "address": "Via di prova 1",
+      "created": "2026-11-14T13:37:48.008+00:00",
+      "updated": "2026-11-14T13:37:48.312+00:00",
+      "decision": "accepted",
+      "surveyor": "Ale",
+      "last_name": "Flusso completo",
+      "readiness": {
+        "label": "Pratica archiviata",
+        "ready": false,
+        "blockers": []
+      },
+      "survey_at": "2026-11-20T09:00:00+00:00",
+      "categories": [
+        "Elettrico",
+        "Idraulico"
+      ],
+      "first_name": "Cliente",
+      "accepted_at": "2026-11-14T13:37:48.138+00:00",
+      "appointment": "2026-11-22T09:00:00+00:00",
+      "assigned_to": "Ale",
+      "customer_id": "6ada4834-b128-4c04-b124-5a729168369d",
+      "intake_type": "quote",
+      "preparation": [],
+      "survey_notes": "Rilievi di prova",
+      "work_minutes": 120,
+      "work_special": "",
+      "booking_notes": "Solo dati inventati",
+      "quote_sent_at": "2026-11-14T13:37:48.122+00:00",
+      "survey_minutes": 60,
+      "survey_special": "",
+      "fiscal_required": 1,
+      "workflow_version": 27,
+      "survey_completed_at": "2026-11-14T13:37:48.012+00:00"
+    },
+    {
+      "id": "7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "notes": "",
+      "phone": "",
+      "title": "Verifica prese",
+      "client": "Cliente Due",
+      "status": "quote",
+      "address": "Via di prova 1",
+      "created": "2026-11-14T13:37:47.965+00:00",
+      "updated": "2026-11-14T13:37:48.541+00:00",
+      "decision": "pending",
+      "surveyor": "Ale",
+      "last_name": "Due",
+      "readiness": {
+        "label": "Da preventivare",
+        "ready": false,
+        "blockers": []
+      },
+      "survey_at": "2026-11-14T10:00:00+00:00",
+      "categories": [
+        "Elettrico"
+      ],
+      "first_name": "Cliente",
+      "accepted_at": null,
+      "appointment": null,
+      "assigned_to": "Ale",
+      "customer_id": "ac11ef27-c7a4-4d1b-b832-ee16748079a0",
+      "intake_type": "quote",
+      "preparation": [],
+      "survey_notes": "Controllare quadro",
+      "work_minutes": 60,
+      "work_special": "",
+      "booking_notes": "Nuovo appuntamento concordato",
+      "quote_sent_at": null,
+      "survey_minutes": 90,
+      "survey_special": "Citofono da verificare",
+      "fiscal_required": 0,
+      "workflow_version": 8,
+      "survey_completed_at": null
+    },
+    {
+      "id": "4e6a8633-b92b-4ff6-a420-ac2e152f85c2",
+      "notes": "",
+      "phone": "456",
+      "title": "Verifica prese",
+      "client": "Cliente Uno",
+      "status": "quote",
+      "address": "Indirizzo lavoro corretto",
+      "created": "2026-11-14T13:37:47.949+00:00",
+      "updated": "2026-11-14T13:37:48.615+00:00",
+      "decision": "pending",
+      "surveyor": "Mattia",
+      "last_name": "Uno",
+      "readiness": {
+        "label": "Da preventivare",
+        "ready": false,
+        "blockers": []
+      },
+      "survey_at": "2026-11-13T09:00:00+00:00",
+      "categories": [],
+      "first_name": "Cliente",
+      "accepted_at": null,
+      "appointment": null,
+      "assigned_to": "",
+      "customer_id": "a3d16bab-d94c-455b-9943-d40a9cbcbc40",
+      "intake_type": "quote",
+      "preparation": [],
+      "survey_notes": "",
+      "work_minutes": 60,
+      "work_special": "",
+      "booking_notes": "Richiesta aggiornata",
+      "quote_sent_at": null,
+      "survey_minutes": 60,
+      "survey_special": "",
+      "fiscal_required": 0,
+      "workflow_version": 1,
+      "survey_completed_at": null
+    }
+  ],
+  "reminders": [
+    {
+      "id": "a9a8360e-367e-497f-8fec-28d84ce01188",
+      "kind": "quick",
+      "notes": "",
+      "title": "Ritiro ricambio",
+      "due_at": "2027-02-04T09:00:00+00:00",
+      "status": "done",
+      "urgent": 1,
+      "created": "2026-11-14T13:37:48.489+00:00",
+      "updated": "2026-11-14T13:37:48.492+00:00",
+      "version": 3,
+      "category": "other",
+      "practice": "7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "recipient": "Ale",
+      "anchor_day": 4,
+      "can_manage": true,
+      "repeat_rule": "none",
+      "can_complete": true,
+      "creator_name": "Fabiana",
+      "lead_minutes": 15,
+      "snoozed_until": null,
+      "blocked_reason": "",
+      "duration_minutes": 60
+    },
+    {
+      "id": "91f5f8a5-b701-40a1-8910-b2a056a06ae2",
+      "kind": "reminder",
+      "notes": "",
+      "title": "Controlla documenti",
+      "due_at": "2027-02-10T10:00:00+00:00",
+      "status": "open",
+      "urgent": 0,
+      "created": "2026-11-14T13:37:48.465+00:00",
+      "updated": "2026-11-14T13:37:48.477+00:00",
+      "version": 1,
+      "category": "other",
+      "practice": null,
+      "recipient": "Fabiana",
+      "anchor_day": 3,
+      "can_manage": true,
+      "repeat_rule": "weekly",
+      "can_complete": true,
+      "creator_name": "Mattia",
+      "lead_minutes": 15,
+      "snoozed_until": null,
+      "blocked_reason": "",
+      "duration_minutes": 60
+    }
+  ],
+  "signatures": [
+    {
+      "id": "9a2e6151-3545-441d-866b-07c1f28b033f",
+      "author": "Ale",
+      "digest": "42fc2a3ccc39af703c2a56ce90fa5ae0f2dd3cab4c337b8b7e4436651485b752",
+      "report": "7da1a80d-700f-46cf-bf40-d269353d8500",
+      "signer": "",
+      "waiver": "Cliente non presente nella prova",
+      "created": "2026-11-14T13:37:48.307+00:00",
+      "practice": "06cb8ea9-fde2-4dc0-9473-38483fe67cbb"
+    }
+  ],
+  "observations": [
+    {
+      "id": "b5321873-8394-47bf-bd25-8f04bc29a2ef",
+      "text": "Appunto senza rete",
+      "author": "Ale",
+      "created": "2026-11-14T13:37:48.541+00:00",
+      "practice": "7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "captured_at": "2026-11-10T10:00:00+00:00"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "8106f131-37f0-4371-86ee-c80b297e5ce0",
+      "ends": "2027-02-05T12:00:00+00:00",
+      "starts": "2027-02-05T09:00:00+00:00",
+      "status": "returned",
+      "created": "2026-11-14T13:37:48.523+00:00",
+      "version": 2,
+      "assignee": "Ale",
+      "practice": "7e2f9910-9b61-496a-a853-f13024f7cd95",
+      "equipment": "214869ad-aaea-4291-9cda-6b1533efc16d",
+      "return_note": "Cavo da controllare"
+    }
+  ],
+  "equipment_busy": [],
+  "reminder_history": [
+    {
+      "id": "964237c3-2a33-48e8-905a-83d6ad3d9220",
+      "note": "",
+      "actor": "Ale",
+      "action": "block",
+      "created": "2026-11-14T13:37:48.492+00:00",
+      "reminder": "a9a8360e-367e-497f-8fec-28d84ce01188",
+      "occurrence": "2027-02-04T09:00:00+00:00"
+    },
+    {
+      "id": "3fe616b9-4dc5-4d12-9c79-268f908152b0",
+      "note": "",
+      "actor": "Ale",
+      "action": "complete",
+      "created": "2026-11-14T13:37:48.492+00:00",
+      "reminder": "a9a8360e-367e-497f-8fec-28d84ce01188",
+      "occurrence": "2027-02-04T09:00:00+00:00"
+    },
+    {
+      "id": "80777228-013f-4c24-89d7-6cb45135b6e8",
+      "note": "Fornitore chiuso",
+      "actor": "Ale",
+      "action": "block",
+      "created": "2026-11-14T13:37:48.49+00:00",
+      "reminder": "a9a8360e-367e-497f-8fec-28d84ce01188",
+      "occurrence": "2027-02-04T09:00:00+00:00"
+    },
+    {
+      "id": "96573870-bccc-4790-8349-62380be0d6a0",
+      "note": "",
+      "actor": "Fabiana",
+      "action": "save",
+      "created": "2026-11-14T13:37:48.489+00:00",
+      "reminder": "a9a8360e-367e-497f-8fec-28d84ce01188",
+      "occurrence": "2027-02-04T09:00:00+00:00"
+    },
+    {
+      "id": "dbf5abb3-ed54-477c-9b6a-84da2a7d2e25",
+      "note": "Verificato",
+      "actor": "Fabiana",
+      "action": "complete",
+      "created": "2026-11-14T13:37:48.477+00:00",
+      "reminder": "91f5f8a5-b701-40a1-8910-b2a056a06ae2",
+      "occurrence": "2027-02-03T10:00:00+00:00"
+    },
+    {
+      "id": "6c6c53f2-afbc-496a-bf4f-91ddf071e7fe",
+      "note": "",
+      "actor": "Mattia",
+      "action": "save",
+      "created": "2026-11-14T13:37:48.465+00:00",
+      "reminder": "91f5f8a5-b701-40a1-8910-b2a056a06ae2",
+      "occurrence": "2027-02-03T10:00:00+00:00"
+    }
+  ],
+  "pilot_capabilities": [
+    "booking",
+    "confirmed",
+    "survey",
+    "workflow",
+    "files",
+    "calendar",
+    "reminders",
+    "logs",
+    "extras",
+    "signatures",
+    "equipment",
+    "observations"
+  ],
+  "calendar_preferences": {
+    "ale": "E5B323",
+    "view": "Settimana",
+    "mattia": "DB1025",
+    "special": "827D77",
+    "weekend": true,
+    "end_hour": 20,
+    "start_hour": 7
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "prepared_on": "2026-12-09",
+  "timezone": "Europe/Rome",
+  "original_upload": {
+    "filename": "Archivio.zip",
+    "sha256": "da9ab974e1073faf6b8de8231224d63caf2d7805d29ab7336208e716890cbbbc"
+  },
+  "bundle_id": "com.tuttofarebergamosrl.gestione",
+  "apple_company_team": "H92BC87XXV",
+  "app_store_connect_id": "6843137416",
+  "apple_account_changes_verified": {
+    "original_app_id_registered": true,
+    "existing_app_record_aligned_to_original_bundle": true,
+    "ios_version": "1.0",
+    "macos_version_added": "1.0",
+    "category": "Business",
+    "subtitle": "Gestione lavori e squadra",
+    "descriptions_saved": [
+      "iOS",
+      "macOS"
+    ]
+  },
+  "device_evidence": {
+    "source": "owner-provided screenshot IMG_4628.PNG",
+    "observed_local_time": "2026-12-09 16:35",
+    "pending_uploads_shown": 0,
+    "status_shown": "Tutto sincronizzato",
+    "offline_copy_enabled": false,
+    "not_a_future_state_guarantee": true
+  },
+  "backend": {
+    "host": "xrdarqwbhayjfjbshcal.supabase.co",
+    "changed": false,
+    "live_data_written": false
+  },
+  "native_tests_executed": false,
+  "native_archives_created": false,
+  "apple_build_uploaded": false,
+  "automatic_distribution_active": false,
+  "xcode_cloud_workflow_configured": false,
+  "supported_remote_repository_connected": false,
+  "app_review_submitted": false,
+  "remote_push_enabled": false,
+  "local_candidate": {
+    "version": "1.0",
+    "build": 33,
+    "scheme": "Tuttofare-Distribuzione"
+  },
+  "cloud_next_build_minimum": 34,
+  "remaining": [
+    "Run native tests and signed archives",
+    "Connect a private supported source repository",
+    "Initialize Xcode Cloud in Xcode and verify first workflow",
+    "Publish app-specific privacy policy and complete review metadata",
+    "Verify company-signed data transition and separate team logins",
+    "Submit approved stable distribution and verify automatic updates on devices",
+    "Qualify original-backend APNs delivery"
+  ],
+  "local_source_repository": {
+    "branch": "main",
+    "created": true,
+    "remote_configured": false
+  }
+}
