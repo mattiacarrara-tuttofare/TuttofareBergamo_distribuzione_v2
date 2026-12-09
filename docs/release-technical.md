@@ -40,6 +40,16 @@ Per impostazione predefinita il comando non chiede a Xcode di creare o aggiornar
 
 L'opzione consente a Xcode di aggiornare profili e certificati per la firma automatica; non abilita l'upload. La validazione/esportazione App Store resta un passaggio successivo. Non ripubblicare due contenuti differenti come build locale 33.
 
+### Correzione del report XCTest dopo la prima prova sul Mac
+
+La prima esecuzione reale sul Mac ha completato **87 test XCTest senza errori**. Il passaggio successivo si è interrotto perché `package-tests.xml` non era stato creato, nonostante l'uscita riuscita di `swift test`. Il successivo messaggio Swift Testing con zero test riguarda l'altro framework e non annulla i risultati XCTest.
+
+Questo comportamento corrisponde al problema documentato da SwiftPM: nel runner XCTest seriale `--xunit-output` può non creare il file richiesto. Entrambi i comandi dei test usano quindi **`--parallel --num-workers 1`**: viene selezionato il runner che produce l'XML, con un solo worker per eseguire un test XCTest alla volta. L'opzione `--xunit-output` mantiene il percorso come argomento separato. Swift Testing rimane abilitato; il suo eventuale report distinto non sostituisce quello XCTest.
+
+Restano obbligatori esito del comando riuscito, report XCTest presente, gruppi attesi e assenza di errori o test saltati. Non si accettano report vuoti né un semplice messaggio di successo come sostituto dell'XML. La correzione deve ancora essere confermata sul Mac; il primo tentativo non aveva raggiunto il regression harness OfflineVault né gli Archive.
+
+Fonti primarie: [SwiftPM #9961, riproduzione del problema con XCTest e Swift Testing](https://github.com/swiftlang/swift-package-manager/issues/9961) e [SwiftPM #4752, runner parallelo con un solo worker](https://github.com/swiftlang/swift-package-manager/issues/4752).
+
 ## Xcode Cloud
 
 La prima configurazione deve essere avviata in Xcode. Serve il progetto completo in un repository Git privato su un provider supportato: GitHub, GitLab o Bitbucket. Il pacchetto contiene un repository Git locale sul ramo `main`, senza remoti o credenziali. Il collegamento a un provider privato deve ancora essere effettuato; non è stato caricato codice su un provider Git esterno.

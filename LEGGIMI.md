@@ -2,6 +2,8 @@
 
 Preparazione del 9 dicembre 2026, basata sull’archivio originale fornito da Mattia.
 
+**Pacchetto 2:** corretto il comando che produce i resoconti XCTest. Il primo avvio sul Mac ha mostrato 87 test superati e zero fallimenti, poi si è fermato perché il resoconto XML non era stato generato. La nuova esecuzione deve ancora verificare il resoconto, completare i test della copia locale e creare gli archivi firmati.
+
 ## Stato attuale
 
 L’app originale sull’iPhone si apre. La schermata inviata da Mattia il 9 dicembre alle 16:35 mostra **Invii da completare · 0** e **Tutto sincronizzato**, con conservazione offline disattivata. Il dato vale al momento della schermata: va ricontrollato subito prima del passaggio alla nuova firma, se nel frattempo si continua a lavorare.
@@ -30,7 +32,7 @@ Se il comando si ferma, conservare la cartella e condividere soltanto il log del
 
 ## Cosa manca per gli aggiornamenti automatici
 
-1. Eseguire realmente test e compilazione firmata su Mac o Xcode Cloud. In questa preparazione sono stati eseguiti i controlli statici, non Xcode.
+1. Completare il collaudo nativo e la compilazione firmata su Mac o Xcode Cloud. Il primo avvio sul Mac ha superato 87 XCTest del pacchetto, ma si è interrotto sul resoconto mancante prima dei test della copia locale e degli archivi. La versione 2 corregge il comando; il collaudo completo resta da eseguire.
 2. Collegare il progetto a un repository privato su un provider supportato e avviare il primo workflow Xcode Cloud dal Mac. Gli script sono pronti, ma il collegamento e il workflow non sono ancora attivi.
 3. Completare informativa privacy pubblica specifica dell’app, screenshot, dichiarazioni e accesso per la revisione Apple.
 4. Collaudare accesso e continuità dei dati con la firma aziendale e gli account del team, poi ottenere l’approvazione per la distribuzione stabile.

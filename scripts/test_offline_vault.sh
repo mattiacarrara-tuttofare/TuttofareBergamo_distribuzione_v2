@@ -49,7 +49,10 @@ let package = Package(
     dependencies: [.package(name: "TuttofareSource", path: "$source_literal")],
     targets: [
         .target(name: "OfflineVaultTestSupport", dependencies: [
-            .product(name: "TuttofareCore", package: "TuttofareSource")
+            .product(name: "TuttofareCore", package: "TuttofareSource"),
+            // Keep the original cloud dependency graph reachable so SwiftPM
+            // cannot prune the lockfile pins while building this test harness.
+            .product(name: "TuttofareCloud", package: "TuttofareSource")
         ]),
         .testTarget(name: "OfflineVaultRegressionTests", dependencies: [
             "OfflineVaultTestSupport",
@@ -94,7 +97,8 @@ verify_pins
 
 # xcrun respects the DEVELOPER_DIR selected by the local or Xcode Cloud runner.
 # Keychain tests use a unique test-only service and temporary directory per case.
-xcrun swift test --package-path "$harness_dir" --force-resolved-versions --xunit-output "$report"
+xcrun swift test --package-path "$harness_dir" --force-resolved-versions \
+    --parallel --num-workers 1 --xunit-output "$report"
 verify_pins
 if [[ ! -s "$report" ]]; then
     echo "Il collaudo non ha prodotto un rapporto XCTest valido." >&2
